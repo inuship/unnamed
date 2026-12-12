@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dashboard — Halcyon</title>
+<meta name="description" content="Your Halcyon dashboard: account summary, download and quick links.">
+<meta name="theme-color" content="#0a0a0b">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Halcyon">
+<meta property="og:title" content="Dashboard — Halcyon">
+<meta property="og:description" content="Your Halcyon dashboard: account summary, download and quick links.">
+<meta property="og:image" content="assets/img/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/img/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="assets/img/favicon-16.png">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body data-requires-auth>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="ambient" aria-hidden="true"></div>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html" aria-label="Halcyon home">
+      <img src="assets/img/logo.png" alt="" width="34" height="34">
+      <span>HALCYON<small>PC OPTIMIZER</small></span>
+    </a>
+    <nav class="main-nav" aria-label="Main">
+        <a href="features.html">Features</a>
+        <a href="download.html">Download</a>
+        <a href="changelog.html">Changelog</a>
+    </nav>
+    <div class="header-actions">
+      <span data-auth-guest><a class="btn btn-ghost btn-sm" href="login.html">Log in</a></span>
+      <span data-auth-user hidden><a class="btn btn-ghost btn-sm" href="dashboard.html">Dashboard</a></span>
+      <span data-auth-user hidden><button class="btn btn-ghost btn-sm" type="button" data-logout>Log out</button></span>
+      <a class="btn btn-primary btn-sm" href="download.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5M12 15V3"/></svg> Download free</a>
+    </div>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-label="Open menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  </div>
+</header>
+<main id="main">
+  <section class="section-tight" style="padding-top:56px">
+    <div class="container">
+      
+      <div class="config-banner" data-config-banner role="note">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg>
+        <div><strong>Accounts are not configured yet.</strong>
+        <span data-config-banner-detail>The site owner still needs to paste the Supabase URL and anon key into <code>assets/js/config.js</code> (see README.md). Until then, sign-in is disabled — nothing here will pretend to work. Halcyon itself is free and needs no account: <a href="download.html" style="text-decoration:underline">download it now</a>.</span></div>
+      </div>
+      <div class="dash-head">
+        <div class="avatar" data-profile="initial" aria-hidden="true">H</div>
+        <div>
+          <h1>Welcome, <span data-profile="name">—</span></h1>
+          <p class="sub"><span data-profile="email">—</span> · <span data-profile="plan">Free</span> plan · member since <span data-profile="since">—</span></p>
+        </div>
+        <div class="actions">
+          <a class="btn btn-primary" href="download.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5M12 15V3"/></svg> Download Halcyon</a>
+          <button class="btn btn-ghost" type="button" data-logout>Log out</button>
+        </div>
+      </div>
+
+      <div class="grid grid-3" style="margin-bottom:20px">
+        <article class="card reveal in">
+          <div class="icon-chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6.5 8-6.5s8 2.5 8 6.5"/></svg></div>
+          <h3>Account</h3>
+          <div class="kv" style="margin-top:8px">
+            <div class="row"><span class="k">Username</span><span class="v" data-profile="username">—</span></div>
+            <div class="row"><span class="k">Email</span><span class="v" data-profile="email">—</span></div>
+            <div class="row"><span class="k">Email status</span><span class="v" data-profile="verified">—</span></div>
+            <div class="row"><span class="k">Plan</span><span class="v" data-profile="plan">Free</span></div>
+          </div>
+        </article>
+        <article class="card reveal in">
+          <div class="icon-chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5M12 15V3"/></svg></div>
+          <h3>Your download</h3>
+          <p>Latest release <b style="color:var(--text)" data-config-version>v3.0.0</b> for Windows 10 / 11. Free, no account required to install, every tweak reversible.</p>
+          <p style="margin-top:18px"><a class="btn btn-ghost btn-sm" href="download.html">Go to download <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></p>
+        </article>
+        <article class="card reveal in">
+          <div class="icon-chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-3.6 8-10V5l-8-3-8 3v7c0 6.4 8 10 8 10z"/><path d="m9 11.5 2 2 4-4.5"/></svg></div>
+          <h3>Session &amp; security</h3>
+          <div class="kv" style="margin-top:8px">
+            <div class="row"><span class="k">Last sign-in</span><span class="v" data-profile="lastSignIn">—</span></div>
+            <div class="row"><span class="k">Member since</span><span class="v" data-profile="since">—</span></div>
+          </div>
+          <p style="margin-top:16px"><a class="btn btn-ghost btn-sm" href="account.html#change-password">Change password</a></p>
+        </article>
+      </div>
+
+      <div class="grid grid-2" style="align-items:start">
+        <div>
+          <h2 style="font-size:21px;margin-bottom:18px">Quick links</h2>
+          <div style="display:grid;gap:12px">
+            <a class="quick-link" href="account.html"><span class="icon-chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .34 1.87l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.7 1.7 0 0 0-1.87-.34 1.7 1.7 0 0 0-1 1.55V21a2 2 0 1 1-4 0v-.09a1.7 1.7 0 0 0-1-1.55 1.7 1.7 0 0 0-1.87.34l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06A1.7 1.7 0 0 0 4.6 15a1.7 1.7 0 0 0-1.55-1H3a2 2 0 1 1 0-4h.09a1.7 1.7 0 0 0 1.55-1 1.7 1.7 0 0 0-.34-1.87l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.7 1.7 0 0 0 1.87.34h.01a1.7 1.7 0 0 0 1-1.55V3a2 2 0 1 1 4 0v.09a1.7 1.7 0 0 0 1 1.55h.01a1.7 1.7 0 0 0 1.87-.34l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.7 1.7 0 0 0-.34 1.87v.01a1.7 1.7 0 0 0 1.55 1H21a2 2 0 1 1 0 4h-.09a1.7 1.7 0 0 0-1.51 1z"/></svg></span><span><b>Account settings</b><span>Profile, email and password</span></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            <a class="quick-link" href="features.html"><span class="icon-chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21v-7M4 10V3M12 21v-9M12 8V3M20 21v-5M20 12V3"/><path d="M1.5 14h5M9.5 8h5M17.5 16h5"/></svg></span><span><b>Browse all 96+ tweaks</b><span>Eight categories, explained plainly</span></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            <a class="quick-link" href="changelog.html"><span class="icon-chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 2 9 5-9 5-9-5 9-5z"/><path d="m3 12 9 5 9-5M3 17l9 5 9-5"/></svg></span><span><b>Release notes</b><span>What's new in <span data-config-version>v3.0.0</span></span></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </div>
+        </div>
+        <article class="card">
+          <h3 style="margin-bottom:16px">Getting started</h3>
+          <ul class="check-list">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span><b>Download Halcyon</b> from the <a href="download.html" style="text-decoration:underline">download page</a> and verify the checksum if you like.</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span><b>Run a scan</b> — Halcyon reads your current settings before suggesting anything.</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span><b>Apply tweaks by category,</b> starting with Performance and Privacy for the biggest difference.</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span><b>Undo anything, anytime</b> — per tweak, per category, or all at once.</span></li>
+          </ul>
+          <p class="small muted" style="margin-top:20px">Tweak history lives in the app on your PC, not on this website — your system data stays on your system.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="index.html" aria-label="Halcyon home">
+          <img src="assets/img/logo.png" alt="" width="34" height="34">
+          <span>HALCYON<small>PC OPTIMIZER</small></span>
+        </a>
+        <p>A free, premium monochrome optimizer for Windows. 96+ real tweaks, every one reversible, no ads and no fake “boost” theatre.</p>
+      </div>
+      <nav class="footer-col" aria-label="Product">
+        <h3>Product</h3>
+        <ul>
+          <li><a href="features.html">Features</a></li>
+          <li><a href="download.html">Download</a></li>
+          <li><a href="changelog.html">Changelog</a></li>
+          <li><a href="index.html#faq">FAQ</a></li>
+        </ul>
+      </nav>
+      <nav class="footer-col" aria-label="Account">
+        <h3>Account</h3>
+        <ul>
+          <li><a href="register.html">Create account</a></li>
+          <li><a href="login.html">Log in</a></li>
+          <li><a href="dashboard.html">Dashboard</a></li>
+          <li><a href="account.html">Account settings</a></li>
+        </ul>
+      </nav>
+      <nav class="footer-col" aria-label="Resources">
+        <h3>Resources</h3>
+        <ul>
+          <li><a href="#" data-github-link>GitHub</a></li>
+          <li><a href="#" data-github-link>Releases</a></li>
+          <li><a href="download.html#verify">Verify checksum</a></li>
+          <li><a href="#" data-support-email>Support</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span data-year>2026</span> Halcyon. Free forever.</span>
+      <span>Windows 10 / 11 · <span class="mono" data-config-version>v3.0.0</span></span>
+    </div>
+  </div>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="assets/js/config.js"></script>
+<script src="assets/js/main.js"></script>
+<script src="assets/js/auth.js"></script>
+</body>
+</html>
